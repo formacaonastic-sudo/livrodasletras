@@ -197,7 +197,7 @@ function criarPagina(letraTopo, palavras, corFundo, numeroPagina){
         linha.classList.add('linha');
         let divPal=document.createElement('div');
         divPal.classList.add('palavra');
-        divPal.style.color=['#e6194b','#3cb44b','#ffe119','#4363d8','#f58231','#911eb4'][i%6];
+        divPal.style.color=['#e6194b','#3cb44b','#000000','#4363d8','#f58231','#911eb4'][i%6];
         divPal.textContent=palavra+' 🔊';
         divPal.onclick=()=>falar(palavra);
         linha.appendChild(divPal);
